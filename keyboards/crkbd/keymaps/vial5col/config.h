@@ -41,17 +41,43 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #define DYNAMIC_KEYMAP_LAYER_COUNT 6
 #define TAPPING_TERM 180
 
+
+// Trackpad support
+#define AZOTEQ_IQS5XX_TPS43
+#define AZOTEQ_IQS5XX_TAP_ENABLE true
+#define AZOTEQ_IQS5XX_TWO_FINGER_TAP_ENABLE true
+#define AZOTEQ_IQS5XX_PRESS_AND_HOLD_ENABLE true
+#define AZOTEQ_IQS5XX_SWIPE_X_ENABLE false
+#define AZOTEQ_IQS5XX_SWIPE_Y_ENABLE false
+#define AZOTEQ_IQS5XX_ZOOM_ENABLE   false
+
+// Sensitivity tuning
+#define AZOTEQ_IQS5XX_TAP_TIME 100
+#define AZOTEQ_IQS5XX_TAP_DISTANCE 8
+#define AZOTEQ_IQS5XX_HOLD_TIME 400
+#define AZOTEQ_IQS5XX_TIMEOUT_MS 6
+
+#define SPLIT_POINTING_ENABLE
+#define POINTING_DEVICE_RIGHT
+//#define MASTER_RIGHT
+#define MASTER_LEFT
+//#define EE_HANDS
+
+//#define USE_SERIAL_PD2
+
+
+
+/* Select hand configuration */
+
 //#define USE_MATRIX_I2C
 #ifdef KEYBOARD_crkbd_rev1_legacy
 #    undef USE_I2C
 #    define USE_SERIAL
 #endif
 
-/* Select hand configuration */
-
 // #define MASTER_LEFT
 // #define MASTER_RIGHT
-#define EE_HANDS
+// #define EE_HANDS
 #define DOUBLE_TAP_SHIFT_TURNS_ON_CAPS_WORD
 
 #ifdef RGB_MATRIX_ENABLE

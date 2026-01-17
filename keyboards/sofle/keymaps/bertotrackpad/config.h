@@ -44,11 +44,11 @@
 #define AZOTEQ_IQS5XX_TAP_TIME 100
 #define AZOTEQ_IQS5XX_TAP_DISTANCE 8
 #define AZOTEQ_IQS5XX_HOLD_TIME 400
-#define AZOTEQ_IQS5XX_TIMEOUT_MS 4
+#define AZOTEQ_IQS5XX_TIMEOUT_MS 6
 
 #define SPLIT_POINTING_ENABLE
 #define POINTING_DEVICE_RIGHT
-// #define MASTER_RIGHT
+//#define MASTER_RIGHT
 #define MASTER_LEFT
 //#define EE_HANDS
 
@@ -103,20 +103,18 @@
 #define ENABLE_RGB_MATRIX_RIVERFLOW
 
 /**
- * define EE_HANDS in order to be able to plug the right half of the keyboard to the computer.
- * otherwise that half thinks it's the left side and the entire keyboard is a mirror image of
- * what it should be.
+ * 
  *
- * in order to use this, each half of the firmware needs to be compile specifically for the
- * right or left halves:
+ * 
  *
  * ```
  * 
- * qmk flash -kb sofle -km bertotrackpad -e CONVERT_TO=promicro_rp2040
+ * 
+ * 
 
  * ```
  */
-// #define EE_HANDS
+// 
 
 #define RGB_MATRIX_MAXIMUM_BRIGHTNESS 127
 #define RGB_MATRIX_DEFAULT_HUE 32
